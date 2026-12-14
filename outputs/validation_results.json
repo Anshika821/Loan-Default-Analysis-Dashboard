@@ -1,0 +1,66 @@
+{
+  "all_checks_passed": true,
+  "checks": [
+    {
+      "metric": "Total Loan Applications",
+      "python_value": 32411,
+      "sql_value": 32411,
+      "match": true
+    },
+    {
+      "metric": "Total Loan Amount ($)",
+      "python_value": 310937900,
+      "sql_value": 310937900,
+      "match": true
+    },
+    {
+      "metric": "Defaulted Loans",
+      "python_value": 7089,
+      "sql_value": 7089,
+      "match": true
+    },
+    {
+      "metric": "Non-Defaulted Loans",
+      "python_value": 25322,
+      "sql_value": 25322,
+      "match": true
+    },
+    {
+      "metric": "Default Rate (%)",
+      "python_value": 21.87,
+      "sql_value": 21.87,
+      "match": true
+    },
+    {
+      "metric": "Average Loan Amount ($)",
+      "python_value": 9593.59,
+      "sql_value": 9593.59,
+      "match": true
+    },
+    {
+      "metric": "Missing Values in Cleaned CSV",
+      "python_value": 0,
+      "sql_value": 0,
+      "match": true
+    },
+    {
+      "metric": "Duplicate loan_id Count",
+      "python_value": 0,
+      "sql_value": 0,
+      "match": true
+    },
+    {
+      "metric": "All 7 Loan Grades (Counts, Defaults, Rates)",
+      "python_value": "7 grades matched",
+      "sql_value": "7 grades matched",
+      "match": true
+    },
+    {
+      "metric": "All 6 Loan Purposes (Counts, Defaults, Rates)",
+      "python_value": "6 purposes matched",
+      "sql_value": "6 purposes matched",
+      "match": true
+    }
+  ],
+  "note": "SQL queries were executed against an in-memory SQLite mirror of the Oracle SQL schema (loan_grade_ref, loan_applications, vw_loan_grade_summary, vw_loan_purpose_risk_summary) to verify exact record counts and arithmetic. Oracle SQL scripts in sql/ use standard Oracle syntax ready for Oracle 19c/21c/23c."
+}

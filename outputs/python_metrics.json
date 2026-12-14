@@ -1,0 +1,242 @@
+{
+  "audit": {
+    "raw_row_count": 32581,
+    "raw_col_count": 12,
+    "raw_missing_values": {
+      "person_age": 0,
+      "person_income": 0,
+      "person_home_ownership": 0,
+      "person_emp_length": 895,
+      "loan_intent": 0,
+      "loan_grade": 0,
+      "loan_amnt": 0,
+      "loan_int_rate": 3116,
+      "loan_status": 0,
+      "loan_percent_income": 0,
+      "cb_person_default_on_file": 0,
+      "cb_person_cred_hist_length": 0
+    },
+    "duplicate_rows_found": 165,
+    "age_outliers_removed": 5,
+    "emp_length_outliers_flagged": 2,
+    "rows_after_dedup": 32416,
+    "rows_after_age_filter": 32411,
+    "emp_length_imputed_value": 4.0,
+    "grade_int_rate_medians": {
+      "A": 7.49,
+      "B": 10.99,
+      "C": 13.48,
+      "D": 15.31,
+      "E": 16.82,
+      "F": 18.54,
+      "G": 20.16
+    },
+    "cleaned_row_count": 32411,
+    "cleaned_col_count": 16,
+    "cleaned_missing_values": {
+      "loan_id": 0,
+      "person_age": 0,
+      "person_income": 0,
+      "person_home_ownership": 0,
+      "person_emp_length": 0,
+      "loan_intent": 0,
+      "loan_grade": 0,
+      "loan_amnt": 0,
+      "loan_int_rate": 0,
+      "loan_status": 0,
+      "loan_percent_income": 0,
+      "cb_person_default_on_file": 0,
+      "cb_person_cred_hist_length": 0,
+      "loan_status_label": 0,
+      "income_group": 0,
+      "loan_amount_band": 0
+    },
+    "cleaned_duplicates": 0
+  },
+  "kpis": {
+    "total_loan_applications": 32411,
+    "total_loan_amount": 310937900,
+    "defaulted_loans": 7089,
+    "non_defaulted_loans": 25322,
+    "default_rate_pct": 21.87,
+    "average_loan_amount": 9593.59,
+    "median_loan_amount": 8000.0,
+    "average_interest_rate_pct": 11.02,
+    "average_borrower_income": 65897.96
+  },
+  "by_grade": [
+    {
+      "loan_grade": "A",
+      "total_loans": 10703,
+      "defaulted_loans": 1066,
+      "total_loan_amount": 91464650,
+      "avg_loan_amount": 8545.7,
+      "avg_interest_rate": 7.34,
+      "default_rate_pct": 9.96
+    },
+    {
+      "loan_grade": "B",
+      "total_loans": 10384,
+      "defaulted_loans": 1695,
+      "total_loan_amount": 103742875,
+      "avg_loan_amount": 9990.65,
+      "avg_interest_rate": 11.0,
+      "default_rate_pct": 16.32
+    },
+    {
+      "loan_grade": "C",
+      "total_loans": 6436,
+      "defaulted_loans": 1336,
+      "total_loan_amount": 59343250,
+      "avg_loan_amount": 9220.52,
+      "avg_interest_rate": 13.47,
+      "default_rate_pct": 20.76
+    },
+    {
+      "loan_grade": "D",
+      "total_loans": 3620,
+      "defaulted_loans": 2138,
+      "total_loan_amount": 39297850,
+      "avg_loan_amount": 10855.76,
+      "avg_interest_rate": 15.36,
+      "default_rate_pct": 59.06
+    },
+    {
+      "loan_grade": "E",
+      "total_loans": 963,
+      "defaulted_loans": 621,
+      "total_loan_amount": 12441875,
+      "avg_loan_amount": 12919.91,
+      "avg_interest_rate": 16.99,
+      "default_rate_pct": 64.49
+    },
+    {
+      "loan_grade": "F",
+      "total_loans": 241,
+      "defaulted_loans": 170,
+      "total_loan_amount": 3546875,
+      "avg_loan_amount": 14717.32,
+      "avg_interest_rate": 18.6,
+      "default_rate_pct": 70.54
+    },
+    {
+      "loan_grade": "G",
+      "total_loans": 64,
+      "defaulted_loans": 63,
+      "total_loan_amount": 1100525,
+      "avg_loan_amount": 17195.7,
+      "avg_interest_rate": 20.24,
+      "default_rate_pct": 98.44
+    }
+  ],
+  "by_purpose": [
+    {
+      "loan_intent": "Debt Consolidation",
+      "total_loans": 5189,
+      "defaulted_loans": 1488,
+      "total_loan_amount": 49841750,
+      "avg_loan_amount": 9605.27,
+      "default_rate_pct": 28.68
+    },
+    {
+      "loan_intent": "Medical",
+      "total_loans": 6042,
+      "defaulted_loans": 1617,
+      "total_loan_amount": 56018875,
+      "avg_loan_amount": 9271.58,
+      "default_rate_pct": 26.76
+    },
+    {
+      "loan_intent": "Home Improvement",
+      "total_loans": 3594,
+      "defaulted_loans": 940,
+      "total_loan_amount": 37241475,
+      "avg_loan_amount": 10362.12,
+      "default_rate_pct": 26.15
+    },
+    {
+      "loan_intent": "Personal",
+      "total_loans": 5497,
+      "defaulted_loans": 1094,
+      "total_loan_amount": 52664100,
+      "avg_loan_amount": 9580.52,
+      "default_rate_pct": 19.9
+    },
+    {
+      "loan_intent": "Education",
+      "total_loans": 6409,
+      "defaulted_loans": 1106,
+      "total_loan_amount": 60750200,
+      "avg_loan_amount": 9478.89,
+      "default_rate_pct": 17.26
+    },
+    {
+      "loan_intent": "Venture",
+      "total_loans": 5680,
+      "defaulted_loans": 844,
+      "total_loan_amount": 54421500,
+      "avg_loan_amount": 9581.25,
+      "default_rate_pct": 14.86
+    }
+  ],
+  "by_income_group": [
+    {
+      "income_group": "Low (<35K)",
+      "total_loans": 6184,
+      "defaulted_loans": 2789,
+      "total_loan_amount": 36580175,
+      "avg_loan_amount": 5915.29,
+      "default_rate_pct": 45.1
+    },
+    {
+      "income_group": "Lower-Middle (35K-55K)",
+      "total_loans": 9639,
+      "defaulted_loans": 2149,
+      "total_loan_amount": 79946200,
+      "avg_loan_amount": 8294.03,
+      "default_rate_pct": 22.29
+    },
+    {
+      "income_group": "Upper-Middle (55K-85K)",
+      "total_loans": 9686,
+      "defaulted_loans": 1527,
+      "total_loan_amount": 102119875,
+      "avg_loan_amount": 10543.04,
+      "default_rate_pct": 15.77
+    },
+    {
+      "income_group": "High (85K+)",
+      "total_loans": 6902,
+      "defaulted_loans": 624,
+      "total_loan_amount": 92291650,
+      "avg_loan_amount": 13371.73,
+      "default_rate_pct": 9.04
+    }
+  ],
+  "by_home_ownership": [
+    {
+      "person_home_ownership": "Rent",
+      "total_loans": 16375,
+      "defaulted_loans": 5177,
+      "default_rate_pct": 31.62
+    },
+    {
+      "person_home_ownership": "Other",
+      "total_loans": 106,
+      "defaulted_loans": 33,
+      "default_rate_pct": 31.13
+    },
+    {
+      "person_home_ownership": "Mortgage",
+      "total_loans": 13367,
+      "defaulted_loans": 1687,
+      "default_rate_pct": 12.62
+    },
+    {
+      "person_home_ownership": "Own",
+      "total_loans": 2563,
+      "defaulted_loans": 192,
+      "default_rate_pct": 7.49
+    }
+  ]
+}

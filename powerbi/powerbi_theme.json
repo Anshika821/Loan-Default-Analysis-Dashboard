@@ -1,0 +1,57 @@
+{
+  "name": "Banking Credit Risk Clean Theme",
+  "dataColors": [
+    "#2E86AB",
+    "#D9534F",
+    "#1B4F72",
+    "#F0AD4E",
+    "#117A65",
+    "#5D6D7E",
+    "#8E44AD",
+    "#E67E22"
+  ],
+  "background": "#F8FAFC",
+  "foreground": "#1E293B",
+  "tableAccent": "#2E86AB",
+  "good": "#117A65",
+  "neutral": "#F0AD4E",
+  "bad": "#D9534F",
+  "visualStyles": {
+    "*": {
+      "*": {
+        "background": [
+          {
+            "color": {
+              "solid": {
+                "color": "#FFFFFF"
+              }
+            },
+            "transparency": 0
+          }
+        ],
+        "border": [
+          {
+            "show": true,
+            "color": {
+              "solid": {
+                "color": "#E2E8F0"
+              }
+            },
+            "radius": 8
+          }
+        ],
+        "title": [
+          {
+            "fontColor": {
+              "solid": {
+                "color": "#0F172A"
+              }
+            },
+            "fontSize": 12,
+            "bold": true
+          }
+        ]
+      }
+    }
+  }
+}

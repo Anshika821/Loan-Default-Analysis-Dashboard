@@ -1,0 +1,56 @@
+// ============================================================================
+// Loan Default Analysis - Phase 4: Power BI DAX Measures
+// Table Name: cleaned_loan_data (from data/processed/cleaned_loan_data.csv)
+// ============================================================================
+
+// 1. KPI Card: Total Loan Applications (Expected Portfolio Total: 32,411)
+Total Loan Applications =
+COUNTROWS(cleaned_loan_data)
+
+// 2. KPI Card: Total Loan Amount (Expected Portfolio Total: $310,937,900)
+Total Loan Amount =
+SUM(cleaned_loan_data[loan_amnt])
+
+// 3. KPI Card: Defaulted Loans (Expected Portfolio Total: 7,089)
+Defaulted Loans =
+CALCULATE(
+    COUNTROWS(cleaned_loan_data),
+    cleaned_loan_data[loan_status] = 1
+)
+
+// Supporting Measure: Non-Defaulted Loans (Expected Portfolio Total: 25,322)
+Non-Defaulted Loans =
+CALCULATE(
+    COUNTROWS(cleaned_loan_data),
+    cleaned_loan_data[loan_status] = 0
+)
+
+// 4. KPI Card: Default Rate (Expected Portfolio Total: 21.87%)
+Default Rate =
+DIVIDE(
+    [Defaulted Loans],
+    [Total Loan Applications],
+    0
+)
+
+// 5. KPI Card: Average Loan Amount (Expected Portfolio Total: $9,593.59)
+Average Loan Amount =
+AVERAGE(cleaned_loan_data[loan_amnt])
+
+// Supporting Measure: Average Interest Rate (Expected Portfolio Total: 11.02%)
+Average Interest Rate =
+AVERAGE(cleaned_loan_data[loan_int_rate]) / 100
+
+// Supporting Measure: Defaulted Loan Amount ($)
+Defaulted Loan Amount =
+CALCULATE(
+    SUM(cleaned_loan_data[loan_amnt]),
+    cleaned_loan_data[loan_status] = 1
+)
+
+// Supporting Measure: Non-Defaulted Loan Amount ($)
+Non-Defaulted Loan Amount =
+CALCULATE(
+    SUM(cleaned_loan_data[loan_amnt]),
+    cleaned_loan_data[loan_status] = 0
+)
